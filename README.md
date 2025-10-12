@@ -4,12 +4,6 @@
 
 ---
 
-## 🚀 Project Overview
-This project is a **full-stack web application** that predicts the **next day’s stock closing price** using an **LSTM (Long Short-Term Memory) neural network**. It combines a **React frontend**, **Django REST Framework backend**, and **machine learning model** integration to deliver interactive predictions and visualizations for stock prices.  
-<img width="1919" height="892" alt="image" src="https://github.com/user-attachments/assets/be1cad89-277e-4892-8838-564b2e99a274" />
-
----
-
 ## 🚀 Live Demo
 
 🔗 Visit the Site: https://stocksight-frontend-hosted.vercel.app/
@@ -18,9 +12,22 @@ This project is a **full-stack web application** that predicts the **next day’
 
 may need to wake up the backend: 
 https://stocksight-xnzz.onrender.com/
+
+---
+
+## 🚀 Project Overview
+This project is a **full-stack web application** that predicts the **next day’s stock closing price** using an **LSTM (Long Short-Term Memory) neural network**. It combines a **React frontend**, **Django REST Framework backend**, and **machine learning model** integration to deliver interactive predictions and visualizations for stock prices.  
+<img width="1919" height="892" alt="image" src="https://github.com/user-attachments/assets/be1cad89-277e-4892-8838-564b2e99a274" />
+<img width="1918" height="905" alt="image" src="https://github.com/user-attachments/assets/ab9d65f7-b84c-43ef-94ef-03ec7315318c" />
+<img width="1216" height="775" alt="image" src="https://github.com/user-attachments/assets/f98400c8-c3f6-4924-8efc-5cac18e8a254" />
+<img width="1570" height="844" alt="image" src="https://github.com/user-attachments/assets/460bb398-1e60-403e-ac97-5daeaf53bb6c" />
+
 ---
 
 **Key Features:**
+
+<img width="940" height="800" alt="image" src="https://github.com/user-attachments/assets/d1815beb-1eda-4584-9f62-571a87fc7cc8" />
+
 - Secure **JWT-based authentication** (Access + Refresh tokens)  
 - Input any stock ticker to fetch **10 years of historical stock data** from Yahoo Finance  
 - Display **closing price trends** with **100-day & 200-day EMAs**  
